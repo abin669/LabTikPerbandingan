@@ -10,8 +10,8 @@ Tugas UAS Berbasis Project, mata kuliah Sistem Informasi, Program Studi
 Teknik Informatika, UIN Maulana Malik Ibrahim Malang.
 
 ## Anggota Kelompok
-- [ISI] Nama (NIM)
-- [ISI] Nama (NIM)
+- Palmeda Abigail Yunta Paris 240605110191 
+- Dhamar Abinaya Fikra 210605110186
 - [ISI] Nama (NIM)
 
 ## Fitur
